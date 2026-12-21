@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "obras-publicas-linha-do-tempo"
+version = "0.1.0"
+description = "Public timeline of Brazilian federal works (ObrasGov) — stalled-work signals for human review, never accusations"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+obras-publicas-linha-do-tempo = "obras_publicas_linha_do_tempo.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
